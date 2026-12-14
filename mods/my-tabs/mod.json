@@ -19,7 +19,7 @@
     {
       "title": "Choose Run Target",
       "command": "my-tabs.mobile-target",
-      "words": "scheme flavor whitelabel white label module target"
+      "words": "scheme flavor module target"
     },
     {
       "title": "Choose Run Device",
