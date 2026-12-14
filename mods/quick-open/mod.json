@@ -1,0 +1,9 @@
+{
+  "place": "none",
+  "title": "Open Quickly",
+  "overlay": { "kind": "dialog", "width": 620, "frame": "none" },
+  "palette": [
+    { "title": "Open Quickly", "command": "mod.open", "args": { "name": "quick-open" }, "words": "file go to open search" },
+    { "title": "Find in Project", "command": "mod.open", "args": { "name": "quick-find" }, "words": "search grep text find in files" }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "place": "none",
+  "title": "Sheet tabs",
+  "cloned_from": {
+    "name": "sheet-tabs",
+    "version": "0.1.21"
+  },
+  "palette": [
+    {
+      "title": "Run Mobile App",
+      "command": "my-tabs.mobile-run",
+      "words": "run build android ios simulator emulator xcode"
+    },
+    {
+      "title": "Stop Mobile App",
+      "command": "my-tabs.mobile-stop",
+      "words": "stop kill run"
+    },
+    {
+      "title": "Choose Run Target",
+      "command": "my-tabs.mobile-target",
+      "words": "scheme flavor whitelabel white label module target"
+    },
+    {
+      "title": "Choose Run Device",
+      "command": "my-tabs.mobile-device",
+      "words": "simulator emulator device destination"
+    },
+    {
+      "title": "Refresh Mobile Project",
+      "command": "my-tabs.mobile-refresh",
+      "words": "detect mobile android ios rescan"
+    }
+  ]
+}
